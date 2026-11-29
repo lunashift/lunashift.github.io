@@ -15,6 +15,7 @@
 - [Hitzewallungen-Tagebuch (German)](https://lunashift.github.io/hitzewallungen-tagebuch.html)
 - [Registro dei sintomi della perimenopausa (Italian)](https://lunashift.github.io/registro-sintomi-perimenopausa.html)
 - [Symptom-Tagebuch in der Perimenopause (German)](https://lunashift.github.io/wechseljahre-symptome-tagebuch.html)
+- [How to track irregular periods in perimenopause](https://lunashift.github.io/irregular-periods-perimenopause.html)
 - [What to log before a doctor's appointment](https://lunashift.github.io/perimenopause-doctor-appointment.html)
 - [Support](https://lunashift.github.io/support.html)
 - [Privacy policy](https://lunashift.github.io/privacy.html)
