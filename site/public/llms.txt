@@ -22,6 +22,7 @@
 - [Brain fog in perimenopause: what to write down](https://lunashift.github.io/perimenopause-brain-fog.html)
 - [HRT diary: what to log in the first 3 months](https://lunashift.github.io/hrt-diary.html)
 - [Perimenopause mood swings and anxiety: a simple mood diary](https://lunashift.github.io/perimenopause-mood-swings.html)
+- [Perimenopause sleep problems: a simple sleep diary](https://lunashift.github.io/perimenopause-sleep-problems.html)
 - [HRT-Tagebuch (Deutsch): was Sie in den ersten 3 Monaten notieren](https://lunashift.github.io/hrt-tagebuch.html)
 - [Support](https://lunashift.github.io/support.html)
 - [Privacy policy](https://lunashift.github.io/privacy.html)
