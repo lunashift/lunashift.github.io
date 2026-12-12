@@ -24,6 +24,7 @@
 - [Perimenopause mood swings and anxiety: a simple mood diary](https://lunashift.github.io/perimenopause-mood-swings.html)
 - [Perimenopause sleep problems: a simple sleep diary](https://lunashift.github.io/perimenopause-sleep-problems.html)
 - [Perimenopause joint pain and headaches: a simple diary](https://lunashift.github.io/perimenopause-joint-pain-headaches.html)
+- [Perimenopause tiredness and palpitations: a simple diary](https://lunashift.github.io/perimenopause-fatigue-palpitations.html)
 - [HRT-Tagebuch (Deutsch): was Sie in den ersten 3 Monaten notieren](https://lunashift.github.io/hrt-tagebuch.html)
 - [Journal THS (français) : quoi noter les 3 premiers mois](https://lunashift.github.io/journal-ths.html)
 - [Diario de THS (español): qué anotar los 3 primeros meses](https://lunashift.github.io/diario-terapia-hormonal.html)
