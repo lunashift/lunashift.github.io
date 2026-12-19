@@ -32,6 +32,7 @@
 - [Nevoeiro mental na perimenopausa (português): o que registar](https://lunashift.github.io/nevoeiro-mental-menopausa.html)
 - [Brouillard mental à la ménopause (Français) : quoi noter](https://lunashift.github.io/brouillard-mental-menopause.html)
 - [HRT-Tagebuch (Deutsch): was Sie in den ersten 3 Monaten notieren](https://lunashift.github.io/hrt-tagebuch.html)
+- [Règles irrégulières à la périménopause (Français) : quoi noter](https://lunashift.github.io/regles-irregulieres-perimenopause.html)
 - [Journal THS (français) : quoi noter les 3 premiers mois](https://lunashift.github.io/journal-ths.html)
 - [Diario de THS (español): qué anotar los 3 primeros meses](https://lunashift.github.io/diario-terapia-hormonal.html)
 - [Diario TOS (italiano): cosa annotare nei primi 3 mesi](https://lunashift.github.io/diario-terapia-ormonale.html)
