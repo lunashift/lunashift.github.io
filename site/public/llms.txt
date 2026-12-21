@@ -27,6 +27,7 @@
 - [Perimenopause tiredness and palpitations: a simple diary](https://lunashift.github.io/perimenopause-fatigue-palpitations.html)
 - [Gehirnnebel in den Wechseljahren (Deutsch): was Sie notieren](https://lunashift.github.io/gehirnnebel-wechseljahre.html)
 - [Unregelmäßige Periode in den Wechseljahren (Deutsch): was Sie notieren](https://lunashift.github.io/unregelmaessige-periode-wechseljahre.html)
+- [Niebla mental en la perimenopausia (español): qué anotar](https://lunashift.github.io/niebla-mental-menopausia.html)
 - [Brouillard mental à la ménopause (Français) : quoi noter](https://lunashift.github.io/brouillard-mental-menopause.html)
 - [HRT-Tagebuch (Deutsch): was Sie in den ersten 3 Monaten notieren](https://lunashift.github.io/hrt-tagebuch.html)
 - [Journal THS (français) : quoi noter les 3 premiers mois](https://lunashift.github.io/journal-ths.html)
